@@ -6,6 +6,8 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "langchain>=1.7.0",
+    "langchain-tavily>=0.2.18",
+    "tavily-python>=0.8.5",
 ]
 
 [dependency-groups]
